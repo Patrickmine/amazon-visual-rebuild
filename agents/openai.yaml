@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Visual Rebuild"
+  short_description: "从参考图重建 Amazon 商品视觉底图"
+  default_prompt: "Use $amazon-visual-rebuild to rebuild one Amazon product visual from my reference image and product white-background image."
